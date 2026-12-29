@@ -1,0 +1,12 @@
+Consistency Keeper — 30-second example run
+
+1. The HUD says Next: Reference. Catch a 🖼 token (+100).
+2. Next becomes Camera. Catch 🎥 (+110 with combo).
+3. Next becomes Light. Catch 💡 (+120). One full recipe done.
+4. A 🌀 Drift falls toward you — move away, it costs a life.
+5. After 6 correct tokens you reach Level 2 and tokens fall faster.
+6. At 60 seconds (or 0 lives) you get a grade, e.g. "On-model pro",
+   and can copy your score to share.
+
+Creator takeaway: Reference -> Camera -> Light, same order every shot,
+is how you stop an AI character drifting between clips.
